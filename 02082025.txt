@@ -1,0 +1,15 @@
+função= 
+metodo= dentro de uma classe.
+
+
+função dentro de um classe:
+@staticmethod
+def brinquedos típicos():
+	brinquedors = ["osso", "ursinho"]
+
+
+método estático # metodos estático fica dentro de uma classe.
+dogo.brinquedos_tipicos()
+
+
+#norte=n,sul=s,leste=e,oeste=w

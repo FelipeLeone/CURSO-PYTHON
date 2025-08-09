@@ -1,0 +1,51 @@
+09082025
+Professor Paulo Henrique
+Paulo Varelo (Linkedim)
+
+API Apliccan Program Interfaces
+Interface de comunicações Entre Aplicações.
+
+
+4 tipos de api
+post
+dlete
+get
+put
+
+cliente_> Menu__>API---> Banco de Dados.
+
+REST- api simples escaláveis, crescem,tem condições
+SOAP
+RPC
+Web Socketes
+
+#REST Representational State Tranfer é uma estrutura comunicaçoes de API. É uma arquitetura de software
+#GET para visualizar objeto
+#put Atualiza completamente o objeto
+#POST para inserir obj
+#patch para atualizar em parte o obj
+#Delete p remover obj
+
+Codigos
+200 sucesso
+404 Erro
+
+
+**************
+mockapi.io
+
+
+Cursos:
+skill for all (cisco academy python Essentials 1,2 )
+DESC penstest cyber segurança (DCPT)
+OSCP CERTIFICA
+FORTINET
+CYBERSECURITY ESSENTIALS CISCO
+
+NS3
+nse 4  CUSTA
+AWARI.COM.BR
+
+PYTHON ESSENTIALS 
+
+

@@ -1,0 +1,64 @@
+26072025
+Erros
+Objetos e Interfaces
+
+final do dia vamos usar google IA STUDIO
+Console para testar a Gemini.
+250 perguntas hj é permitido.
+
+https://aistudio.google.com/apikey
+
+
+Podemos subir fotos --> Empada--> Calorias-->proteinas-->Carboidatros-->Gordura
+
+json é um dicionário
+
+jsaon load
+
+dionario= nme idade 
+
+p carregar json é o json.load
+
+p salvar json é json.dump ou thor.json
+
+Para Salvar é "Tudo ou nada" ou salva o arquivo inteiro ou nada
+
+ensure-ascii=false
+
+usar try/exce = tratamento de erro
+
+#cria um arquivo json formatação q facilita leiuta
+
+r= ler arquivo no python
+
+json é um formato que de arquivo q usado somente em python ? v ou f
+= Falso
+
+Pergunta:
+Json é uma boa alternativa p banco ou armazenamento seguro de grande volumes de dados?
+Não há segurança e efeficencia para grande volumes de dados grandes.
+excel ou banco de dados seria mais indicado.
+
+
+
+**********************
+"espada"--> como usar esse texto para excluir os ingredientes?
+receitas["ESPADA"]["INGREDIENTES"]
+
+
+P.O.O--> REALMENTE COMPLEXO.
+
+PROGRAMAÇÃO ORIENTADA A OBEJETOS.
+
+TURTUE-->TARTARUGA
+
+
+__init__():
+
+
+tkinter
+customtkinter + moderno
+streamlit => web
+
+
+

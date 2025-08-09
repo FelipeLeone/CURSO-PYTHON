@@ -1,0 +1,10 @@
+   # cara ou coroa
+    # sortear um número entre 1 e 2
+ladosMoeda = ["cara", "coroa"] 
+#cara_ou_coroa = random.randint(1,2)
+# if cara_ou_coroa == 1:
+#     print ("Deu Cara")
+# else:
+#     print ("Deu coroa")
+num = random.randint(0,1)
+print (f"Deu {ladosMoeda[num]}")

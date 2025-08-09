@@ -1,0 +1,34 @@
+and 
+vv v
+fv f
+vf f
+ff f
+
+or
+vv= v
+fv= v
+vf= v
+ff= f
+
+not
+v=f
+f=v
+
+not rico
+not pobre
+
+
+logado = false
+
+if not logado
+print Acesso negado
+else 
+print bem vindo de volta
+
+
+****************************************
+idoso=true
+if idoso == true (!corta essa parte!)
+else:
+if true = verdadeiro
+*************************************

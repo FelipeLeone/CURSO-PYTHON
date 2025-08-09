@@ -1,0 +1,20 @@
+12072025
+Dict...cont
+funções
+arquivos
+ctxt, json
+
+desafios #6,7,8,9
+forca
+cripto
+age of mythology.
+
+
+
+
+# Convertendo o deslocamento para inteiro
+try:
+    deslocamento_int = int(deslocamento)
+    exibir_mensagem(mensagem, deslocamento_int)
+except ValueError:
+    print("Deslocamento inválido! Por favor, digite um número inteiro.")
